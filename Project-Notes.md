@@ -1,4 +1,4 @@
-This is a running document for keeping notes on important modifications, updates, or decisions made during the project. Be sure to note date and your initials if make a note.
+This is a running document for keeping notes on important modifications, updates, or decisions made during the project. Be sure to note the date and your initials if make a note.
 
 ***
 **2019 Mar 03, CTW**: 
